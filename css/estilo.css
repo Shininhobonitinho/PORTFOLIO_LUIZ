@@ -1,0 +1,117 @@
+#menu {
+    background-color: #1e223d;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+html,body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #e6d5b7;
+    
+}
+
+#area-conteudo {
+    padding: 25px;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+#area-conteudo img {
+    height: 500px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+span {
+    color: #e6d5b7;
+
+}
+
+a:hover {
+    text-decoration: underline;
+    color: orange;
+    background: rgba(29, 21, 21, 0.808);
+}
+
+a {
+    color: #e6d5b7;
+    text-decoration: none;
+}
+
+hr {
+    width: 100%;
+    color: black;
+    height: 1px;
+}
+
+img {
+    border: 5px solid #000000;
+    display: block;
+    border-radius: 10px;
+    
+}
+
+img:hover {
+    transition: transform 0.3s ease;
+    overflow: hidden;
+    transform: translateY(-5px);
+}
+
+h2 {
+text-align: left;
+}
+
+#legenda {
+text-align: justify;
+flex: 1;
+}
+
+#legenda h3{
+font-size: 30px;
+color: #1e223d;
+}
+
+#legenda p{
+font-size: 20px;
+color: #1a1a2e;
+text-align: justify;
+width: 100%;
+box-sizing: border-box;
+}
+
+#rodape {
+text-align: center;
+align-items: center;
+background-color: #1e223d;
+padding: 30px ;
+color: #e6d5b7;
+}
+
+#rodape h4 {
+top: 0;
+}
+
+hr {
+    color: #1e223d;
+}
